@@ -5,6 +5,7 @@
 - Adapt tooltips to events
 - Adapt icons to love events
 - Add description in tooltip (and data model)
+
 ## Laurent
 - Choose color palette
 - Change color according to relationship state
@@ -14,4 +15,4 @@
 ## Later
 - Present the page
 - Interface for adding timeline
-
+- Light database to add/remove/modify timelines
