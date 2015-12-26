@@ -7,10 +7,10 @@
 - Add description in tooltip (and data model)
 
 ## Laurent
-- Choose color palette
-- Change color according to relationship state
+- Choose color palette **OK**
+- Change color according to relationship state **OK**
 - Find icons for love events (3, crush, one night stand and rake)
-- Remove labels
+- Remove labels **OK**
 
 ## Later
 - Present the page
